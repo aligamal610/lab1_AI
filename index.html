@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Customer Support | Instant AI Chat Help</title>
+  <meta name="description" content="An AI-powered customer support platform that provides instant, smart, and 24/7 responses. Try it free.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo">
+        <div class="logo-badge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2l1.7 4.7L18 8.6l-4.5 2 .8 4.9L12 13.8 7.7 15.5l.8-4.9L4 8.6l4.3-1.9L12 2z" stroke="#0a0a0a" stroke-width="1.2" fill="white"/>
+          </svg>
+        </div>
+        <span>AI Customer Support</span>
+      </div>
+
+      <nav>
+        <a href="#features" class="btn btn-ghost">Features</a>
+        <a href="#pricing" class="btn btn-primary">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">24/7 AI-Powered Assistance</span>
+        <h1>Reduce response time to <span class="highlight">seconds</span> and boost <span class="highlight-alt">customer satisfaction</span>.</h1>
+        <p class="lead">A smart chat system that understands customer questions and replies instantly — learning from your own knowledge base.</p>
+        <div class="cta">
+          <a href="#signup" class="btn btn-primary">Try Free</a>
+          <a href="#demo" class="btn btn-ghost">See Demo</a>
+        </div>
+      </div>
+
+      <!-- Mock Chat -->
+      <div class="card chat" id="demo">
+        <div class="bubble me">Hey! I need help tracking my order.</div>
+        <div class="bubble ai">Hi 👋 Sure! Please share your order ID.</div>
+        <div class="bubble me">#ORD-59342</div>
+        <div class="bubble ai">Got it ✅ The order is <b>Out for delivery</b> and will arrive tomorrow between 2–5 PM.</div>
+        <div class="bubble me">Thanks a lot!</div>
+        <div class="bubble ai typing">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <h2>Why AI Customer Support?</h2>
+      <div class="features">
+        <div class="card feature">
+          <div class="ic">⚡</div>
+          <h3>Instant & Accurate Replies</h3>
+          <p>AI answers FAQs in seconds and routes complex cases to your human team automatically.</p>
+        </div>
+        <div class="card feature">
+          <div class="ic">🔒</div>
+          <h3>Privacy & Security</h3>
+          <p>Your data is safe with complete access control and transparent audit logs.</p>
+        </div>
+        <div class="card feature">
+          <div class="ic">🧩</div>
+          <h3>Easy Integration</h3>
+          <p>Embed the chat widget on your site with a single line of code and start instantly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <h2>Flexible Pricing</h2>
+      <div class="pricing">
+        <div class="card plan">
+          <h4>Free</h4>
+          <div class="price">$0</div>
+          <ul>
+            <li>✅ 100 messages/month</li>
+            <li>✅ Basic customization</li>
+            <li>✅ Starter knowledge base</li>
+          </ul>
+          <a href="#signup" class="btn btn-ghost">Start Now</a>
+        </div>
+        <div class="card plan best">
+          <span class="tag">Popular</span>
+          <h4>Pro</h4>
+          <div class="price">$29<span>/month</span></div>
+          <ul>
+            <li>✅ 5,000 messages</li>
+            <li>✅ WhatsApp & Shopify integration</li>
+            <li>✅ Advanced analytics</li>
+          </ul>
+          <a href="#signup" class="btn btn-primary">Try for Free</a>
+        </div>
+        <div class="card plan">
+          <h4>Enterprise</h4>
+          <div class="price">Custom</div>
+          <ul>
+            <li>✅ Unlimited messages</li>
+            <li>✅ SSO & compliance</li>
+            <li>✅ Dedicated support</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> AI Customer Support — All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
